@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Level Exam Calendar 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .subject-section {
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+            padding-left: 20px;
+        }
+        
+        .subject-section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .exam-card {
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #764ba2;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .exam-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .exam-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .exam-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .exam-date {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+        
+        .exam-details {
+            display: flex;
+            gap: 20px;
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .detail-item span:first-child {
+            font-weight: 600;
+        }
+        
+        .countdown-section {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .countdown-section h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        
+        .countdown {
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+        
+        .important-notes {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .important-notes h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+        
+        .important-notes ul {
+            list-style-position: inside;
+            color: #856404;
+        }
+        
+        .important-notes li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 A-Level Exam Calendar</h1>
+            <p>Summer 2026 | Your Personal Exam Schedule</p>
+        </div>
+        
+        <div class="content">
+            <div class="countdown-section">
+                <h3>⏰ Days Until First Exam</h3>
+                <div class="countdown" id="countdown">Calculating...</div>
+            </div>
+            
+            <div class="subject-section">
+                <h2>📖 AQA Economics (7136)</h2>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 1: Markets and Market Failure</div>
+                        <div class="exam-date">Mon 11 May</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 9:00 AM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 2: National and International Economy</div>
+                        <div class="exam-date">Mon 18 May</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 1:30 PM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 3: Economic Principles and Issues</div>
+                        <div class="exam-date">Thu 4 June</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 9:00 AM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="subject-section">
+                <h2>🔢 Edexcel Mathematics (9MA0)</h2>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 1: Pure Mathematics 1</div>
+                        <div class="exam-date">Wed 3 June</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 1:30 PM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 2: Pure Mathematics 2</div>
+                        <div class="exam-date">Thu 11 June</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 1:30 PM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Paper 3: Statistics & Mechanics</div>
+                        <div class="exam-date">Thu 18 June</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> 1:30 PM</div>
+                        <div class="detail-item"><span>Duration:</span> 2 hours</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="subject-section">
+                <h2>🤔 Eduqas Philosophy</h2>
+                <p style="color: #666; margin-bottom: 15px; font-style: italic;">Note: I couldn't find specific Philosophy exam papers in the Eduqas timetable. This may be listed under Religious Studies. Please check with your exam officer for the exact paper codes and dates.</p>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Component 1 (if applicable)</div>
+                        <div class="exam-date">TBC</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> Check with school</div>
+                        <div class="detail-item"><span>Duration:</span> TBC</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Component 2 (if applicable)</div>
+                        <div class="exam-date">TBC</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> Check with school</div>
+                        <div class="detail-item"><span>Duration:</span> TBC</div>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-header">
+                        <div class="exam-title">Component 3 (if applicable)</div>
+                        <div class="exam-date">TBC</div>
+                    </div>
+                    <div class="exam-details">
+                        <div class="detail-item"><span>Time:</span> Check with school</div>
+                        <div class="detail-item"><span>Duration:</span> TBC</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="important-notes">
+                <h3>⚠️ Important Information</h3>
+                <ul>
+                    <li>All morning exams start at 9:00 AM, afternoon exams at 1:30 PM</li>
+                    <li>Schools may adjust start times by up to 30 minutes - check with your exam officer</li>
+                    <li>Contingency exam day: Wed 24 June 2026 (morning & afternoon sessions)</li>
+                    <li>You must remain available until 24 June in case of disruptions</li>
+                    <li>Arrive at least 30 minutes before your exam start time</li>
+                    <li><strong>Philosophy exams:</strong> Eduqas doesn't list "Philosophy" specifically in their timetable. It may be under Religious Studies or another subject code. Please confirm with your exam officer!</li>
+                    <li>Double-check ALL exam codes with your school's final timetable</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function updateCountdown() {
+            const firstExam = new Date('2026-05-11T09:00:00');
+            const now = new Date();
+            const diff = firstExam - now;
+            
+            if (diff > 0) {
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                document.getElementById('countdown').textContent = days + ' days';
+            } else {
+                document.getElementById('countdown').textContent = 'Exam period ongoing!';
+            }
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 60000);
+    </script>
+</body>
+</html>
